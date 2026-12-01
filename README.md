@@ -8,6 +8,13 @@
 
 </div>
 
+
+<div align="center">
+<img src="docs/launcher.jpg" width="280" alt="Главный экран лаунчера">
+&nbsp;&nbsp;
+<img src="docs/settings.jpg" width="280" alt="Настройки приложения">
+</div>
+
 ---
 
 ## Зачем это нужно
